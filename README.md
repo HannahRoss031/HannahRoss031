@@ -42,14 +42,5 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HannahRoss031&theme=default" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HannahRoss031&theme=default" />
-</p>
-
----
-
 ## 📫 Connect with Me
 I’m always happy to connect, collaborate, and chat about technology, software engineering, and user-focused design. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/hannah-ross03/) or explore my projects here on GitHub!
